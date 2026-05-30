@@ -1,23 +1,27 @@
+<p align="center">
+  <a href="https://jsonpanda.com">
+    <img src="jsonpanda-logo.svg" alt="JSON Panda logo" width="112" />
+  </a>
+</p>
+
+
 # JSON Panda
 
-JSON Panda builds free browser-based tools for formatting, validating, converting, comparing, editing, and minifying JSON.
+JSON Panda provides browser-based tools for formatting, validating, converting, diffing, editing, minifying, schema-checking, and TOON conversion workflows.
 
-![JSON Panda logo](jsonpanda-logo.svg)
+## Official Resources
 
-## Official Links
-
-- Website: https://jsonpanda.com
-- Public feedback: https://github.com/jsonpanda-com/jsonpanda/issues
-- Roadmap: https://github.com/jsonpanda-com/jsonpanda/blob/main/ROADMAP.md
+- Website: [jsonpanda.com](https://jsonpanda.com)
+- Public repository: [jsonpanda-com/jsonpanda](https://github.com/jsonpanda-com/jsonpanda)
+- Feedback and issues: [github.com/jsonpanda-com/jsonpanda/issues](https://github.com/jsonpanda-com/jsonpanda/issues)
+- Roadmap: [ROADMAP.md](https://github.com/jsonpanda-com/jsonpanda/blob/main/ROADMAP.md)
+- Support: contact@gencoloring.ai
 
 ## Product Areas
 
-- JSON formatter and validator
-- JSON converter
-- JSON diff and tree editor
-- JSON Schema validator
-- JSON minifier
-- TOON converter
-- Multilingual developer tooling
+- Beautify or minify JSON with syntax feedback and copy/download actions.
+- Validate JSON and locate parsing errors by line and column.
+- Convert between JSON, YAML, XML, CSV, and TSV.
+- Compare JSON structures side by side and inspect added, deleted, and modified values.
 
-This organization hosts public product documentation and feedback channels for JSON Panda.
+This organization profile points to the official public GitHub resources for JSON Panda. Production source code and private operational configuration are not published here.

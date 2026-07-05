@@ -11,11 +11,11 @@ JSON Panda provides browser-based tools for formatting, validating, converting, 
 
 ## Official Resources
 
-- Website: [jsonpanda.com](https://jsonpanda.com)
+- Website: [JSON Panda JSON formatter and validator](https://jsonpanda.com)
 - Public repository: [jsonpanda-com/jsonpanda](https://github.com/jsonpanda-com/jsonpanda)
-- Feedback and issues: [github.com/jsonpanda-com/jsonpanda/issues](https://github.com/jsonpanda-com/jsonpanda/issues)
+- Feedback and issues: [JSON Panda public feedback on GitHub](https://github.com/jsonpanda-com/jsonpanda/issues)
 - Roadmap: [ROADMAP.md](https://github.com/jsonpanda-com/jsonpanda/blob/main/ROADMAP.md)
-- Support: contact@gencoloring.ai
+- Support: Nano Products shared official support mailbox at contact@gencoloring.ai
 
 ## Product Areas
 
